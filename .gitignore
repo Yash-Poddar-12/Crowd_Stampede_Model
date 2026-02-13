@@ -1,0 +1,48 @@
+# =========================
+# DATASETS (DO NOT PUSH)
+# =========================
+
+# Root datasets
+final_model_dataset/
+training_data_graded_risk/
+training_data_model_data/
+
+# ShanghaiTech dataset
+ShanghaiTech/part_A/
+ShanghaiTech/part_B/
+
+# Generic dataset folders
+data/
+datasets/
+
+# Common raw data formats
+*.csv
+*.xlsx
+*.mat
+*.h5
+*.npy
+*.npz
+
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
